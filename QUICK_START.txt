@@ -1,0 +1,81 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║          🏠 AI STORAGE SERVER - QUICK START GUIDE 🏠          ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+✨ WHAT YOU GOT:
+═══════════════════════════════════════════════════════════════
+
+✓ Personal web-based file storage server
+✓ Beautiful drag-and-drop interface
+✓ Real-time storage & RAM monitoring
+✓ REST API for automation
+✓ Runs on your local machine
+
+
+🚀 START YOUR SERVER (COPY & PASTE THIS):
+═══════════════════════════════════════════════════════════════
+
+cd /vercel/sandbox && ./start_server.sh
+
+
+🌐 OPEN IN BROWSER:
+═══════════════════════════════════════════════════════════════
+
+http://localhost:5000
+
+
+📋 WHAT YOU CAN DO:
+═══════════════════════════════════════════════════════════════
+
+1. Drag & drop files into the browser
+2. Click "Choose Files" to upload
+3. View all your stored files
+4. Download files anytime
+5. Delete files you don't need
+6. Monitor your storage and RAM usage in real-time
+
+
+🛑 STOP THE SERVER:
+═══════════════════════════════════════════════════════════════
+
+Press CTRL+C in the terminal
+
+
+📚 MORE HELP:
+═══════════════════════════════════════════════════════════════
+
+• Full commands list: COMMANDS.txt
+• Detailed guide: SERVER_SETUP_GUIDE.md
+
+
+💡 FEATURES:
+═══════════════════════════════════════════════════════════════
+
+✓ Supports: txt, pdf, png, jpg, gif, doc, docx, zip, json, 
+           csv, py, js, html, css files
+✓ Max file size: 100MB
+✓ Auto-refresh stats every 5 seconds
+✓ Duplicate files handled automatically
+✓ Mobile-friendly interface
+
+
+🔧 TROUBLESHOOTING:
+═══════════════════════════════════════════════════════════════
+
+If you get "command not found":
+    chmod +x start_server.sh
+    ./start_server.sh
+
+If port 5000 is busy:
+    kill -9 $(lsof -t -i:5000)
+    ./start_server.sh
+
+
+═══════════════════════════════════════════════════════════════
+
+                    ENJOY YOUR SERVER! 🎉
+
+═══════════════════════════════════════════════════════════════
